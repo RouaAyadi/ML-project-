@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Environment
+venv/
+env/
+*.env
+
+# Data files
+
+
+# Model files
+
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
